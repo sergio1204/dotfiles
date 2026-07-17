@@ -53,11 +53,11 @@ beautiful.init(theme_path)
 -- Term / Web / FM / Editor / Modkey
 local term = "alacritty"
 
-local web = "vivaldi-stable"
+local web = "firefox"
 local files = "vifmrun"
 local editor = "nvim"
 
-local web2 = "firefox"
+local web2 = "vivaldi-stable"
 local files2 = "yazi"
 local editor2 = "helix"
 

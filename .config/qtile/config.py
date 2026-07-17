@@ -47,11 +47,11 @@ def switchtogroup(group, window):
 # Term / Web / FM / Editor / Modkey
 term = "alacritty"
 
-web = "vivaldi-stable"
+web = "firefox"
 files = "vifmrun"
 editor = "nvim"
 
-web2 = "firefox"
+web2 = "vivaldi-stable"
 files2 = "yazi"
 editor2 = "helix"
 
@@ -327,11 +327,13 @@ screens = [
                 ),
                 widget.KeyboardKbdd(
                     foreground="#F57CB8",
-                    fmt="  {}",
+                    fmt=" {}",
                     configured_keyboards=["us", "ru"],
                     padding=18,
                 ),
-                widget.Systray(),
+                widget.Systray(
+                    icon_size=24,
+                ),
             ],
             28,
             background="#23252e",
