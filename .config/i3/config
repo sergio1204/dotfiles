@@ -224,5 +224,7 @@ bindsym $mod+u exec --no-startup-id udiskie --tray
 exec --no-startup-id feh --bg-scale /home/sergey/Pictures/wallpaper.jpg
 exec --no-startup-id picom -b
 exec --no-startup-id xset b off
+exec --no-startup-id xset s 0 0
+exec --no-startup-id xset dpms 0 0 0
 exec --no-startup-id ~/.screenlayout/one_monitor.sh
 exec_always --no-startup-id ~/.config/polybar/i3wm.sh

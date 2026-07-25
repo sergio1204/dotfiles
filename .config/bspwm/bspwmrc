@@ -39,5 +39,7 @@ xsetroot -cursor_name left_ptr &
 feh --bg-scale /home/sergey/Pictures/wallpaper.jpg &
 picom -b &
 xset b off &
+xset s 0 0 &
+xset dpms 0 0 0 &
 "$HOME"/.config/polybar/bspwm.sh &
 "$HOME"/.screenlayout/two_monitor.sh &
