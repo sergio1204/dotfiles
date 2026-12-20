@@ -48,12 +48,12 @@ def switchtogroup(group, window):
 term = "alacritty"
 
 web = "firefox"
-files = "vifmrun"
+files = "vifm"
 editor = "nvim"
 
 web2 = "vivaldi-stable"
 files2 = "yazi"
-editor2 = "helix"
+editor2 = "hx"
 
 cal = "calcurse"
 mod = "mod4"

@@ -8,12 +8,12 @@
 set $term alacritty
 
 set $web vivaldi-stable
-set $files vifmrun
+set $files vifm
 set $editor nvim
 
 set $web2 firefox
 set $files2 yazi
-set $editor2 helix
+set $editor2 hx
 
 set $cal calcurse
 set $mod Mod4

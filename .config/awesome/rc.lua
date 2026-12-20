@@ -54,12 +54,12 @@ beautiful.init(theme_path)
 local term = "alacritty"
 
 local web = "firefox"
-local files = "vifmrun"
+local files = "vifm"
 local editor = "nvim"
 
 local web2 = "vivaldi-stable"
 local files2 = "yazi"
-local editor2 = "helix"
+local editor2 = "hx"
 
 local cal = "calcurse"
 local modkey = "Mod4"
