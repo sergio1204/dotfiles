@@ -445,13 +445,13 @@ local globalkeys = gears.table.join(
   awful.key({ modkey, "Shift" }, "r", awesome.restart),
   awful.key({ modkey, "Shift" }, "l", awesome.quit),
   awful.key({ modkey, "Shift" }, "k", function()
-    awful.spawn("systemctl reboot")
+    awful.spawn("loginctl reboot")
   end),
   awful.key({ modkey, "Shift" }, "m", function()
-    awful.spawn("systemctl poweroff")
+    awful.spawn("loginctl poweroff")
   end),
   awful.key({ modkey, "Shift" }, "j", function()
-    awful.spawn("systemctl suspend")
+    awful.spawn("loginctl suspend")
   end),
 
   -- Resize window
