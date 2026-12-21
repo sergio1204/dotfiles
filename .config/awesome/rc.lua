@@ -632,7 +632,7 @@ awful.rules.rules = {
   { rule = { class = "mpv" }, properties = { tag = "6", switchtotag = true } },
   { rule = { class = "Gimp" }, properties = { tag = "7", switchtotag = true } },
   { rule = { class = "Telegram" }, properties = { tag = "8", switchtotag = true } },
-  { rule = { class = "cypcut.exe" }, properties = { tag = "9", switchtotag = true } },
+  { rule = { class = "FreeCAD" }, properties = { tag = "9", switchtotag = true } },
 }
 
 -- --------------------------------------------------------------------------------------

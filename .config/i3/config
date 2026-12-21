@@ -7,11 +7,11 @@
 # ----------------------------------
 set $term alacritty
 
-set $web vivaldi-stable
+set $web firefox
 set $files vifm
 set $editor nvim
 
-set $web2 firefox
+set $web2 vivaldi-stable
 set $files2 yazi
 set $editor2 hx
 
@@ -114,9 +114,9 @@ for_window [class="term"] move to workspace 4; workspace 4
 for_window [class="editor"] move to workspace 5; workspace 5
 for_window [class="code-oss"] move to workspace 5; workspace 5
 for_window [class="mpv"] move to workspace 6; workspace 6
-for_window [class="gimp"] move to workspace 7; workspace 7
+for_window [class="Gimp"] move to workspace 7; workspace 7
 for_window [class="Telegram"] move to workspace 8; workspace 8
-for_window [class="cypcut.exe"] move to workspace 9; workspace 9
+for_window [class="FreeCAD"] move to workspace 9; workspace 9
 
 # Floating window
 for_window [class="Blueman-manager"] floating enable

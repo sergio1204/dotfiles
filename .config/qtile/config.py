@@ -182,11 +182,11 @@ groups = [
     Group("2", matches=[Match(wm_class="files")]),
     Group("3", matches=[Match(wm_class="audacious")]),
     Group("4", matches=[Match(wm_class="term")]),
-    Group("5", matches=[Match(wm_class="editor"), Match(wm_class="code-oss")]),
+    Group("5", matches=[Match(wm_class="editor"), Match(wm_class="editor2")]),
     Group("6", matches=[Match(wm_class="mpv")]),
     Group("7", matches=[Match(wm_class="gimp")]),
     Group("8", matches=[Match(wm_class="Telegram")]),
-    Group("9", matches=[Match(wm_class="Steam")]),
+    Group("9", matches=[Match(wm_class="FreeCAD")]),
 ]
 
 for i in groups:

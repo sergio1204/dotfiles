@@ -28,7 +28,7 @@ bspc rule -a code-oss desktop='^5' follow=on
 bspc rule -a mpv desktop='^6' follow=on
 bspc rule -a Gimp desktop='^7' follow=on
 bspc rule -a Telegram desktop='^8' follow=on
-bspc rule -a cypcut.exe desktop='^9' follow=on
+bspc rule -a FreeCAD desktop='^9' follow=on
 
 bspc rule -a Blueman-manager state=floating
 bspc rule -a Steam state=floating
