@@ -294,7 +294,7 @@ awful.screen.connect_for_each_screen(function(s)
       keyboard_icon,
       wibox.container.margin(keyboard_clr, -20),
       clock_clr,
-      wibox.widget.systray(),
+      wibox.container.margin(wibox.widget.systray(), 5, 5, 5, 5),
     },
   })
 end)
